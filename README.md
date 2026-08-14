@@ -9,7 +9,7 @@ A lightweight, high-performance mock programmatic ad-serving auction engine buil
 * **Automated Unit Testing**: Complete test coverage using `pytest` and `httpx`.
 
 ## Tech Stack
-* **Language**: Python 3.x
+* **Language**: Python 3.14.7
 * **Framework**: FastAPI, Uvicorn
 * **Data Validation**: Pydantic v2
 * **Testing**: Pytest, HTTPX
